@@ -7,7 +7,8 @@ I am learning Flutter and, as part of Assignment 2 for the Flutter class at **KU
 
 Quick notes:
 - Project: flutter_application_1
-- Assignment file: lib/Assign_2.dart
+- [Assignment file 2: lib/Assign_2.dart](lib/Assign_2.dart)
+- [Assignment file 3: lib/Assign3.dart](lib/Assign3.dart)
 
 How to run:
 1. Ensure Flutter SDK is installed and set up.
